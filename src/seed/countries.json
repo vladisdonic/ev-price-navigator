@@ -1,0 +1,290 @@
+[
+  {
+    "id": "SK",
+    "name": "Slovakia",
+    "nameLocal": "Slovensko",
+    "flag": "🇸🇰",
+    "currency": "EUR",
+    "vatRate": 0.23,
+    "registrationCosts": {
+      "type": "fixed",
+      "amount": 0,
+      "notes": "EV registration fees vary; placeholder for MVP."
+    },
+    "importFromEU": {
+      "estimatedTransport_EUR": 600,
+      "adminFees_EUR": 150,
+      "ecologyFee_EUR": 0,
+      "otherFees_EUR": 50,
+      "notes": "Indicative import from EU — verify locally."
+    },
+    "electricityPrice_kWh": 0.22,
+    "publicChargingPrice_kWh": 0.45,
+    "hasSubsidy": true,
+    "active": true
+  },
+  {
+    "id": "CZ",
+    "name": "Czech Republic",
+    "nameLocal": "Česká republika",
+    "flag": "🇨🇿",
+    "currency": "CZK",
+    "vatRate": 0.21,
+    "registrationCosts": {
+      "type": "fixed",
+      "amount": 200,
+      "notes": "Approximate registration in EUR equivalent."
+    },
+    "importFromEU": {
+      "estimatedTransport_EUR": 550,
+      "adminFees_EUR": 120,
+      "ecologyFee_EUR": 0,
+      "otherFees_EUR": 40,
+      "notes": "Indicative import from EU."
+    },
+    "electricityPrice_kWh": 0.2,
+    "publicChargingPrice_kWh": 0.42,
+    "hasSubsidy": true,
+    "active": true
+  },
+  {
+    "id": "DE",
+    "name": "Germany",
+    "nameLocal": "Deutschland",
+    "flag": "🇩🇪",
+    "currency": "EUR",
+    "vatRate": 0.19,
+    "registrationCosts": {
+      "type": "fixed",
+      "amount": 200,
+      "notes": "Approximate registration."
+    },
+    "importFromEU": {
+      "estimatedTransport_EUR": 400,
+      "adminFees_EUR": 100,
+      "ecologyFee_EUR": 0,
+      "otherFees_EUR": 40,
+      "notes": "Within EU — transport varies."
+    },
+    "electricityPrice_kWh": 0.35,
+    "publicChargingPrice_kWh": 0.55,
+    "hasSubsidy": false,
+    "active": true
+  },
+  {
+    "id": "AT",
+    "name": "Austria",
+    "nameLocal": "Österreich",
+    "flag": "🇦🇹",
+    "currency": "EUR",
+    "vatRate": 0.2,
+    "registrationCosts": {
+      "type": "fixed",
+      "amount": 150,
+      "notes": "Approximate registration."
+    },
+    "importFromEU": {
+      "estimatedTransport_EUR": 450,
+      "adminFees_EUR": 110,
+      "ecologyFee_EUR": 0,
+      "otherFees_EUR": 35,
+      "notes": "Indicative import from EU."
+    },
+    "electricityPrice_kWh": 0.28,
+    "publicChargingPrice_kWh": 0.5,
+    "hasSubsidy": true,
+    "active": true
+  },
+  {
+    "id": "NL",
+    "name": "Netherlands",
+    "nameLocal": "Nederland",
+    "flag": "🇳🇱",
+    "currency": "EUR",
+    "vatRate": 0.21,
+    "registrationCosts": {
+      "type": "fixed",
+      "amount": 200,
+      "notes": "Approximate registration."
+    },
+    "importFromEU": {
+      "estimatedTransport_EUR": 800,
+      "adminFees_EUR": 130,
+      "ecologyFee_EUR": 0,
+      "otherFees_EUR": 45,
+      "notes": "Indicative import from EU."
+    },
+    "electricityPrice_kWh": 0.32,
+    "publicChargingPrice_kWh": 0.52,
+    "hasSubsidy": false,
+    "active": true
+  },
+  {
+    "id": "FR",
+    "name": "France",
+    "nameLocal": "France",
+    "flag": "🇫🇷",
+    "currency": "EUR",
+    "vatRate": 0.2,
+    "registrationCosts": {
+      "type": "fixed",
+      "amount": 180,
+      "notes": "Approximate registration."
+    },
+    "importFromEU": {
+      "estimatedTransport_EUR": 700,
+      "adminFees_EUR": 120,
+      "ecologyFee_EUR": 0,
+      "otherFees_EUR": 40,
+      "notes": "Indicative import from EU."
+    },
+    "electricityPrice_kWh": 0.26,
+    "publicChargingPrice_kWh": 0.48,
+    "hasSubsidy": true,
+    "active": true
+  },
+  {
+    "id": "BE",
+    "name": "Belgium",
+    "nameLocal": "België / Belgique",
+    "flag": "🇧🇪",
+    "currency": "EUR",
+    "vatRate": 0.21,
+    "registrationCosts": {
+      "type": "fixed",
+      "amount": 190,
+      "notes": "Approximate registration."
+    },
+    "importFromEU": {
+      "estimatedTransport_EUR": 650,
+      "adminFees_EUR": 115,
+      "ecologyFee_EUR": 0,
+      "otherFees_EUR": 40,
+      "notes": "Indicative import from EU."
+    },
+    "electricityPrice_kWh": 0.3,
+    "publicChargingPrice_kWh": 0.5,
+    "hasSubsidy": true,
+    "active": true
+  },
+  {
+    "id": "IT",
+    "name": "Italy",
+    "nameLocal": "Italia",
+    "flag": "🇮🇹",
+    "currency": "EUR",
+    "vatRate": 0.22,
+    "registrationCosts": {
+      "type": "fixed",
+      "amount": 220,
+      "notes": "Approximate registration."
+    },
+    "importFromEU": {
+      "estimatedTransport_EUR": 750,
+      "adminFees_EUR": 140,
+      "ecologyFee_EUR": 0,
+      "otherFees_EUR": 45,
+      "notes": "Indicative import from EU."
+    },
+    "electricityPrice_kWh": 0.29,
+    "publicChargingPrice_kWh": 0.55,
+    "hasSubsidy": true,
+    "active": true
+  },
+  {
+    "id": "ES",
+    "name": "Spain",
+    "nameLocal": "España",
+    "flag": "🇪🇸",
+    "currency": "EUR",
+    "vatRate": 0.21,
+    "registrationCosts": {
+      "type": "fixed",
+      "amount": 200,
+      "notes": "Approximate registration."
+    },
+    "importFromEU": {
+      "estimatedTransport_EUR": 900,
+      "adminFees_EUR": 130,
+      "ecologyFee_EUR": 0,
+      "otherFees_EUR": 45,
+      "notes": "Indicative import from EU."
+    },
+    "electricityPrice_kWh": 0.24,
+    "publicChargingPrice_kWh": 0.46,
+    "hasSubsidy": true,
+    "active": true
+  },
+  {
+    "id": "PL",
+    "name": "Poland",
+    "nameLocal": "Polska",
+    "flag": "🇵🇱",
+    "currency": "PLN",
+    "vatRate": 0.23,
+    "registrationCosts": {
+      "type": "fixed",
+      "amount": 180,
+      "notes": "Approximate registration in EUR equivalent."
+    },
+    "importFromEU": {
+      "estimatedTransport_EUR": 500,
+      "adminFees_EUR": 110,
+      "ecologyFee_EUR": 0,
+      "otherFees_EUR": 40,
+      "notes": "Indicative import from EU."
+    },
+    "electricityPrice_kWh": 0.21,
+    "publicChargingPrice_kWh": 0.44,
+    "hasSubsidy": true,
+    "active": true
+  },
+  {
+    "id": "SI",
+    "name": "Slovenia",
+    "nameLocal": "Slovenija",
+    "flag": "🇸🇮",
+    "currency": "EUR",
+    "vatRate": 0.22,
+    "registrationCosts": {
+      "type": "fixed",
+      "amount": 180,
+      "notes": "Approximate registration."
+    },
+    "importFromEU": {
+      "estimatedTransport_EUR": 500,
+      "adminFees_EUR": 120,
+      "ecologyFee_EUR": 0,
+      "otherFees_EUR": 40,
+      "notes": "Indicative import from EU."
+    },
+    "electricityPrice_kWh": 0.24,
+    "publicChargingPrice_kWh": 0.46,
+    "hasSubsidy": true,
+    "active": true
+  },
+  {
+    "id": "HR",
+    "name": "Croatia",
+    "nameLocal": "Hrvatska",
+    "flag": "🇭🇷",
+    "currency": "EUR",
+    "vatRate": 0.25,
+    "registrationCosts": {
+      "type": "fixed",
+      "amount": 200,
+      "notes": "Approximate registration."
+    },
+    "importFromEU": {
+      "estimatedTransport_EUR": 650,
+      "adminFees_EUR": 150,
+      "ecologyFee_EUR": 0,
+      "otherFees_EUR": 45,
+      "notes": "Indicative import from EU."
+    },
+    "electricityPrice_kWh": 0.22,
+    "publicChargingPrice_kWh": 0.45,
+    "hasSubsidy": true,
+    "active": true
+  }
+]

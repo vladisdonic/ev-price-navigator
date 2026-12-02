@@ -1,0 +1,66 @@
+[
+  {
+    "id": "sk-ev-purchase-2025",
+    "countryCode": "SK",
+    "name": "Purchase subsidy for BEV",
+    "description": "National purchase incentive for battery electric vehicles (amount illustrative for MVP).",
+    "amount_EUR": 5000,
+    "maxVehiclePrice_EUR": 50000,
+    "conditions": ["New vehicle registration in Slovakia", "Private or business buyer eligibility per program rules"],
+    "validFrom": "2025-01-01T00:00:00.000Z",
+    "validTo": null,
+    "sourceUrl": "https://www.minzp.sk/",
+    "active": true
+  },
+  {
+    "id": "cz-ev-subsidy-2025",
+    "countryCode": "CZ",
+    "name": "Czech EV support scheme",
+    "description": "Regional or national EV purchase support (illustrative amount).",
+    "amount_EUR": 4000,
+    "maxVehiclePrice_EUR": 55000,
+    "conditions": ["Check current ministry announcements", "Vehicle category limits may apply"],
+    "validFrom": "2025-01-01T00:00:00.000Z",
+    "validTo": null,
+    "sourceUrl": "https://www.mpo.cz/",
+    "active": true
+  },
+  {
+    "id": "de-no-purchase-subsidy",
+    "countryCode": "DE",
+    "name": "No nationwide purchase subsidy",
+    "description": "Germany previously offered incentives; verify current local programs.",
+    "amount_EUR": 0,
+    "conditions": ["Verify BAFA or successor programs"],
+    "validFrom": "2024-01-01T00:00:00.000Z",
+    "validTo": null,
+    "sourceUrl": "https://www.bafa.de/",
+    "active": true
+  },
+  {
+    "id": "fr-bonus-ecologique",
+    "countryCode": "FR",
+    "name": "Bonus écologique (illustrative)",
+    "description": "Environmental bonus for eligible EVs — amounts and caps change frequently.",
+    "amount_EUR": 4000,
+    "maxVehiclePrice_EUR": 47000,
+    "conditions": ["CO₂ and price caps", "French registration"],
+    "validFrom": "2025-01-01T00:00:00.000Z",
+    "validTo": null,
+    "sourceUrl": "https://www.service-public.fr/",
+    "active": true
+  },
+  {
+    "id": "pl-ev-program",
+    "countryCode": "PL",
+    "name": "Polish EV funding (illustrative)",
+    "description": "Check current NFOŚiGW or successor programs for BEV purchase support.",
+    "amount_EUR": 3500,
+    "maxVehiclePrice_EUR": 45000,
+    "conditions": ["Program windows may open/close", "Domestic MSRP caps"],
+    "validFrom": "2025-01-01T00:00:00.000Z",
+    "validTo": null,
+    "sourceUrl": "https://www.gov.pl/",
+    "active": true
+  }
+]

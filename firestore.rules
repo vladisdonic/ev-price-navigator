@@ -1,0 +1,11 @@
+rules_version = '2';
+
+// Firestore is accessed from Vercel via Firebase Admin SDK (bypasses these rules).
+// Client SDK must not expose write access until you intentionally open reads.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

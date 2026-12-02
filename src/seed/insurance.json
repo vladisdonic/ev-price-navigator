@@ -1,0 +1,29 @@
+[
+  {
+    "id": "ins-m3s-sk",
+    "countryCode": "SK",
+    "modelId": "tesla-model-3-standard",
+    "pzpAnnual_EUR": 120,
+    "kaskoAnnual_EUR": 680,
+    "provider": "estimate",
+    "updatedAt": "2025-03-21T08:00:00.000Z"
+  },
+  {
+    "id": "ins-m3s-de",
+    "countryCode": "DE",
+    "modelId": "tesla-model-3-standard",
+    "pzpAnnual_EUR": 90,
+    "kaskoAnnual_EUR": 720,
+    "provider": "estimate",
+    "updatedAt": "2025-03-21T08:00:00.000Z"
+  },
+  {
+    "id": "ins-mylr-sk",
+    "countryCode": "SK",
+    "modelId": "tesla-model-y-long-range",
+    "pzpAnnual_EUR": 130,
+    "kaskoAnnual_EUR": 760,
+    "provider": "estimate",
+    "updatedAt": "2025-03-21T08:00:00.000Z"
+  }
+]
